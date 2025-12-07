@@ -1,0 +1,196 @@
+/* -------- comics font -------- */
+@import url(
+  'https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #111;
+  color: #ffffff;
+  font-family: BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+/* -------- headers -------- */
+.site-header {
+  background: #222;
+  padding: 20px;
+  border-bottom: 2px solid #ffffff;
+}
+
+.site-header h1 {
+  font-family: 'Bangers', cursive;
+  font-size: 40px;
+  color: #ffeb3b;
+}
+
+/* -------- search panel -------- */
+.search-panel{
+  padding: 50px;
+}
+
+.search-title {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-box input {
+  padding: 8px;
+  width: 200px;
+  border-radius: 4px;
+  border: 2px solid #ffffff;
+  background: #222;
+  color: #ffffff;
+}
+
+.search-box input:focus {
+  border-color: #ffeb3b;
+  outline: none;
+}
+
+.search-box button {
+  padding: 8px 14px;
+  border-radius: 4px;
+  border: 2px solid #ffffff;
+  background: #222;
+  color: #ffffff;
+  font-family: 'Bangers', cursive;
+  font-size: 16px;
+}
+
+.search-box button:hover {
+  background: #ffeb3b;
+  color: #000;
+}
+
+.status-text {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.status-text.error {
+  color: #b01f1f;
+  font-weight: bold;
+}
+
+/* -------- results section -------- */
+#results {
+  padding: 25px 10px 40px;
+}
+
+/* -------- hero card -------- */
+.hero-card {
+  background: #222;
+  border: 3px solid #ffffff;
+  border-radius: 8px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* -------- top layout: image & info -------- */
+.hero-top {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.hero-image {
+  width: 260px;
+  height: 340px;
+  border-radius: 4px;
+  border: 2px solid #ffffff;
+}
+
+.hero-main-info {
+  text-align: left;
+  max-width: 450px;
+  font-size: 15px;
+}
+
+.hero-main-info h2 {
+  font-family: 'Bangers', cursive;
+  color: #ffeb3b;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.hero-main-info p {
+  margin: 4px 0;
+}
+
+/* -------- powerstats heading -------- */
+.stats-title {
+  margin-top: 18px;
+  font-family: 'Bangers', cursive;
+  font-size: 24px;
+}
+
+/* ---- powerstats grid with labels & boxes ---- */
+.powerstats {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  justify-items: center;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-label {
+  font-size: 14px;
+}
+
+.stat-value {
+  width: 150px;
+  height: 55px;
+  background: #ffeb3b;
+  color: #000;
+  border-radius: 4px;
+  border: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* -------- responsiveness -------- */
+@media (max-width: 700px) {
+  .hero-top {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-main-info {
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

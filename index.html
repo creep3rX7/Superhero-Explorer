@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Superhero Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>Superhero Explorer</h1>
+  </header>
+
+  <div class="search-panel">
+    <p class="search-title">Search for a superhero</p>
+    <div class="search-box">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Type a hero name, e.g. Batman"
+      >
+      <button id="searchBtn">Search</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+    <p id="status" class="status-text"></p>
+  </div>
+
+  <div id="results"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
